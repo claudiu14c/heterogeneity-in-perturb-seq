@@ -2,3 +2,5 @@ data/*
 .venv/*
 send.sh
 receive.sh
+.cpa-py39/*
+__pycache__
